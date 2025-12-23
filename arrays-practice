@@ -1,0 +1,58 @@
+example 1
+=========
+#include <iostream>
+using namespace std;
+int main()
+{
+    int A[5];
+    A[0]=12;
+    A[1]=15;
+    A[2]=25;
+    
+    cout << sizeof(A)<< endl;
+    cout <<A[1]<<endl;
+    cout <<A[2]<< endl;
+
+    return 0;
+}
+example 2
+===========
+for each loop to print the array elements
+#include <iostream>
+using namespace std;
+int main()
+{
+    int A[5]={2,4,8,10,12};
+
+    
+    for(int x:A)
+    {
+        cout << x << endl;
+    }
+
+    return 0;
+}
+example 3
+==========
+take input from user for size of an array====
+if you not assigned the elements in array and as per sizeof of array all ohter 
+array elements get assigned zero.
+
+#include <iostream>
+using namespace std;
+int main()
+{
+    int n;
+    cout << "Enter size of array: "<<endl;
+    cin>>n;
+    int A[n];
+    A[0]=2;
+    
+    for(int x:A)
+    {
+        cout << x << endl;
+    }
+
+    return 0;
+}
+=====
